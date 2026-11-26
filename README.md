@@ -21,16 +21,39 @@ I'm a third-year B.Tech Information Technology student at A.V.C. College of Engi
 
 ## What I'm building
 
-| Project | What it does | Status | Highlights |
-|---|---|---|---|
-| **[PRISM AI](https://github.com/nedumaranpm22-cmyk/prism-ai)** | Detects, sorts, and gives disposal guidance for plastic waste | Deployed | YOLO detection, OCR resin code reading, ESP32 sorter · 🥉 IETE Student Chapter |
-| **[GridLens](https://github.com/nedumaranpm22-cmyk/gridlens)** | Localizes energy loss to a feeder segment and flags theft | [Update: Prototype / Proposal] | Auto-calibrated I2R correction · 🥉 Dream to Reality |
-| **[AgriScout](https://github.com/nedumaranpm22-cmyk/agriscout)** | Detects crop disease from leaf images | [Update status] | MobileNetV3, Ollama, Gemini verification |
-| **[She Pulse](https://github.com/nedumaranpm22-cmyk/she-pulse)** | Tracks menstrual cycles, symptoms, and wellness | [Update status] | React + FastAPI dashboard · 🏅 Hackathon Finalist 2026 |
+### ♻️ PRISM AI: Plastic Recognition, Intelligent Segregation & Management
+
+Detects, sorts, and gives disposal guidance for plastic waste. **Deployed**, and placed **3rd** in the IETE Student Chapter Idea Proposal Competition.
+
+**Core technologies:**
+- **Python**: detection and decision pipeline
+- **YOLO**: real-time plastic detection
+- **OCR**: reads resin identification codes
+- **CNN**: fallback classification when a resin code is unreadable
+- **Hybrid decision engine**: confidence-based validation, with low-confidence items sent for manual review
+- **ESP32 and servo motor**: automated sorting hardware
+- **AI-generated guidance**: disposal recommendations based on plastic type and condition
+
+### 🌾 AgriScout: AI Crop Disease Detection Assistant
+
+Diagnoses plant disease from leaf images and gives treatment guidance through an AI assistant.
+
+**Core technologies:**
+- **Python**: model inference and backend logic
+- **MobileNetV3 (CNN)**: leaf disease classification
+- **FastAPI**: backend API
+- **Ollama and Google Gemini**: verify diagnoses, answer follow-up questions, and generate treatment plans
+- **Chatbot with saved chat history**: ongoing conversation support for farmers
 
 ---
 
 ## Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,nodejs,fastapi,flask,js,react,java,sql,mongodb,opencv,git,github,html,css&perline=14&theme=dark" />
+
+</div>
 
 **Languages:**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -39,25 +62,29 @@ I'm a third-year B.Tech Information Technology student at A.V.C. College of Engi
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 **AI / ML:**
-![TensorFlow](https://img.shields.io/badge/CNN-FF6F00?style=flat-square)
+![CNN](https://img.shields.io/badge/CNN-FF6F00?style=flat-square)
 ![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logoColor=black)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 **Backend & Frontend:**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**Tools & Databases:**
+**Databases:**
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**Embedded & Tools:**
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-
 ---
 
 ## GitHub stats
@@ -75,7 +102,7 @@ I'm a third-year B.Tech Information Technology student at A.V.C. College of Engi
 
 - 🏆 **Finalist (Team Lead)**, National-Level Agentic-AI Hackathon 2026
 - 🥉 **3rd Prize (Team Lead)**, Dream to Reality Idea Proposal Competition (GridLens)
-- 🥉 **3rd Prize (Team Lead)**, IETE Student Chapter Competition (PRISM AI)
+- 🥉 **3rd Prize (Team Lead)**, IETE Student Chapter Idea Proposal Competition (PRISM AI)
 - 🥇 **1st Place (×2)**, National-Level Technical Symposium
 
 ---
