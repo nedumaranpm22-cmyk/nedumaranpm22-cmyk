@@ -1,114 +1,175 @@
 <div align="center">
 
-# PM Nedumaran
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&customColorList=F28C28,E8B04B,8EC9F0,2B4C7E&text=Nedumaran&fontSize=60&fontColor=1F1F1F&animation=twinkling&fontAlignY=38&desc=AI%20Engineer%20|%20Full-Stack%20Developer%20|%20Computer%20Vision&descAlignY=60&descColor=1F1F1F"/>
 
-### AI & Full-Stack Developer · Computer Vision · LLM Integration
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=1F1F1F&center=true&vCenter=true&width=700&lines=AI+Engineer;Full+Stack+Developer;Computer+Vision+Enthusiast;Google+Student+Ambassador;Always+Learning+Something+New"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pmnedumaran/)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nedumaran202@gmail.com)
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=nedumaranpm22-cmyk&label=Profile+Views&color=2B4C7E&style=for-the-badge"/>
+
+<img src="https://img.shields.io/github/followers/nedumaranpm22-cmyk?style=for-the-badge&logo=github&color=E8B04B"/>
+
+<img src="https://img.shields.io/github/stars/nedumaranpm22-cmyk?style=for-the-badge&color=F28C28"/>
+
+<br><br>
+
+<a href="https://www.linkedin.com/in/pmnedumaran/">
+<img src="https://img.shields.io/badge/LinkedIn-2B4C7E?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:nedumaran202@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-F28C28?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## About me
+# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> About Me
 
-I'm a third-year B.Tech Information Technology student at A.V.C. College of Engineering (CGPA 8.68). I build AI-powered applications for healthcare, agriculture, sustainability, and energy. I'm a Google Student Ambassador and Student Coordinator of the IETE Student Chapter.
+<img align="right" width="350" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
-**Looking for:** a 2027 internship in Machine Learning, Backend, or Full-Stack development.
+🎓 Third-Year B.Tech Information Technology Student
 
----
+🏫 A.V.C. College of Engineering
 
-## What I'm building
+📈 CGPA: **8.68**
 
-### ♻️ PRISM AI: Plastic Recognition, Intelligent Segregation & Management
+🤖 Passionate about Artificial Intelligence, Machine Learning, Computer Vision and Full-Stack Development.
 
-Detects, sorts, and gives disposal guidance for plastic waste. **Deployed**, and placed **3rd** in the IETE Student Chapter Idea Proposal Competition.
+🌱 Currently building AI-powered solutions for Agriculture, Sustainability, Healthcare and Energy.
 
-**Core technologies:**
-- **Python**: detection and decision pipeline
-- **YOLO**: real-time plastic detection
-- **OCR**: reads resin identification codes
-- **CNN**: fallback classification when a resin code is unreadable
-- **Hybrid decision engine**: confidence-based validation, with low-confidence items sent for manual review
-- **ESP32 and servo motor**: automated sorting hardware
-- **AI-generated guidance**: disposal recommendations based on plastic type and condition
+🎖 Google Student Ambassador
 
-### 🌾 AgriScout: AI Crop Disease Detection Assistant
+🎖 Student Coordinator - IETE Student Chapter
 
-Diagnoses plant disease from leaf images and gives treatment guidance through an AI assistant.
+💼 Looking for a **2027 Internship** in
 
-**Core technologies:**
-- **Python**: model inference and backend logic
-- **MobileNetV3 (CNN)**: leaf disease classification
-- **FastAPI**: backend API
-- **Ollama and Google Gemini**: verify diagnoses, answer follow-up questions, and generate treatment plans
-- **Chatbot with saved chat history**: ongoing conversation support for farmers
+- Machine Learning
+- Backend Development
+- Full Stack Development
+
+<br>
 
 ---
 
-## Tech stack
+# 🚀 Featured Projects
+
+## ♻️ PRISM AI
+
+> Plastic Recognition, Intelligent Segregation & Management
+
+🏆 **3rd Prize** - IETE Student Chapter Idea Proposal Competition
+
+### Features
+
+- Real-time Plastic Detection using YOLO
+- OCR Resin Code Recognition
+- CNN Classification
+- Automated Sorting
+- ESP32 Integration
+- Servo Automation
+- AI Disposal Guidance
+
+**Tech Stack**
+
+`Python` • `YOLO` • `CNN` • `OCR` • `ESP32` • `Flask`
+
+---
+
+## 🌾 AgriScout
+
+AI Crop Disease Detection Assistant
+
+### Features
+
+- Leaf Disease Detection
+- MobileNetV3 Classification
+- AI Chat Assistant
+- Disease Verification
+- Treatment Suggestions
+- Chat History
+- Farmer Friendly Interface
+
+**Tech Stack**
+
+`Python` `FastAPI` `MobileNetV3` `Gemini` `Ollama`
+
+---
+
+# 💻 Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,nodejs,fastapi,flask,js,react,java,sql,mongodb,opencv,git,github,html,css&perline=14&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,nodejs,fastapi,flask,react,js,java,mongodb,postgres,opencv,git,github,html,css&theme=dark"/>
 
 </div>
 
-**Languages:**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-**AI / ML:**
-![CNN](https://img.shields.io/badge/CNN-FF6F00?style=flat-square)
-![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logoColor=black)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-
-**Backend & Frontend:**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Databases:**
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-**Embedded & Tools:**
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ---
 
-## GitHub stats
+# 📊 GitHub Analytics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nedumaranpm22-cmyk&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nedumaranpm22-cmyk&layout=compact&theme=tokyonight&hide_border=true)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=nedumaranpm22-cmyk&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nedumaranpm22-cmyk&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=nedumaranpm22-cmyk&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## Achievements
+# 📈 Contribution Chart
 
-- 🏆 **Finalist (Team Lead)**, National-Level Agentic-AI Hackathon 2026
-- 🥉 **3rd Prize (Team Lead)**, Dream to Reality Idea Proposal Competition (GridLens)
-- 🥉 **3rd Prize (Team Lead)**, IETE Student Chapter Idea Proposal Competition (PRISM AI)
-- 🥇 **1st Place (×2)**, National-Level Technical Symposium
+<div align="center">
+
+<img src="https://ghchart.rshah.org/F28C28/nedumaranpm22-cmyk" alt="Contribution chart" width="100%"/>
+
+</div>
 
 ---
 
-## Let's connect
+# 🏅 Achievements
 
-📧 nedumaran202@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/pmnedumaran/)
+🏆 National-Level Agentic AI Hackathon 2026 Finalist (Team Lead)
 
-*Always open to conversations about applied AI, computer vision, and full-stack projects.*
+🥉 Dream to Reality Idea Proposal Competition - 3rd Prize
+
+🥉 IETE Student Chapter Idea Proposal Competition - 3rd Prize
+
+🥇 National Level Technical Symposium Winner (2×)
+
+---
+
+# 🌐 Connect With Me
+
+<div align="center">
+
+<a href="mailto:nedumaran202@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-F28C28?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/pmnedumaran/">
+<img src="https://img.shields.io/badge/LinkedIn-2B4C7E?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💙 Thanks for visiting my profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=gradient&customColorList=F28C28,E8B04B,8EC9F0,2B4C7E"/>
+
+</div>
