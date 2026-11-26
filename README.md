@@ -18,30 +18,11 @@
 
 ---
 
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> About Me
+# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Professional Summary
 
 <img align="right" width="350" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
-🎓 Third-Year B.Tech Information Technology Student
-
-🏫 A.V.C. College of Engineering
-
-📈 CGPA: **8.68**
-
-🤖 Passionate about Artificial Intelligence, Machine Learning, Computer Vision and Full-Stack Development.
-
-🌱 Currently building AI-powered solutions for Agriculture, Sustainability, Healthcare and Energy.
-
-🎖 Google Student Ambassador
-
-🎖 Student Coordinator - IETE Student Chapter
-
-💼 Looking for a **2027 Internship** in
-
-- Machine Learning
-- Backend Development
-- Full Stack Development
-
+Third-year B.Tech Information Technology student, Builds AI-powered applications with Python, FastAPI, and React, with experience in computer vision (CNN, YOLO), LLM integration, and full-stack development. Led a team to the finals of the National-Level Agentic-AI Hackathon 2026. Seeking a 2027 internship in Machine Learning, Backend, or Full-Stack development.
 <br>
 
 ---
