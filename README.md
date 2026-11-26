@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&customColorList=F28C28,E8B04B,8EC9F0,2B4C7E&text=Nedumaran&fontSize=80&fontColor=1F1F1F&animation=twinkling&fontAlignY=38&desc=AI%20Engineer%20|%20Full-Stack%20Developer%20|%20Computer%20Vision&descAlignY=60&descColor=1F1F1F"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=1F1F1F&center=true&vCenter=true&width=700&lines=AI+Engineer;Full+Stack+Developer;Computer+Vision+Enthusiast;Google+Student+Ambassador;Always+Learning+Something+New"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=2500&pause=1000&color=1F1F1F&center=true&vCenter=true&width=700&lines=AI+Engineer;Full+Stack+Developer;Computer+Vision+Enthusiast;Machine+LEARNING;Always+Learning+Something+New"/>
 
 <br>
 
@@ -18,7 +18,7 @@
 
 ---
 
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Professional Summary
+# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Who I'am
 
 <img align="right" width="350" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
